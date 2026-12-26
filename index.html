@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa de GTA 6</title>
+<link rel="icon" href="iconos/pins/stunt-jump.webp">
+<link rel="stylesheet" href="lib/leaflet.css">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<aside id="panel" aria-label="Filtros y listas">
+  <header>
+    <svg id="sol" viewBox="0 0 64 44" aria-hidden="true">
+      <defs>
+        <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc83d"/><stop offset=".55" stop-color="#ff7a59"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient>
+        <clipPath id="horizonte"><rect x="0" y="0" width="64" height="34"/></clipPath>
+      </defs>
+      <g clip-path="url(#horizonte)"><circle id="disco" cx="32" cy="34" r="17" fill="url(#cielo)"/></g>
+      <path d="M4 35h56M12 39h40M21 43h22" stroke="#2fe0d0" stroke-width="1.6" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <h1>Mapa de GTA 6</h1>
+      <p id="total"></p>
+    </div>
+    <button id="cerrar-panel" class="icono solo-movil" aria-label="Cerrar el panel">✕</button>
+  </header>
+
+  <div class="buscar">
+    <label for="q" class="oculto">Buscar en el mapa</label>
+    <input id="q" type="search" placeholder="Buscar: Bigfoot, salto puente…" autocomplete="off" spellcheck="false">
+    <kbd aria-hidden="true">/</kbd>
+  </div>
+
+  <div id="pestanas" role="tablist" aria-label="Secciones">
+    <button role="tab" id="t-plan" aria-controls="p-plan">Plan 100 %</button>
+    <button role="tab" id="t-cats" aria-controls="p-cats">Explorar</button>
+    <button role="tab" id="t-ruta" aria-controls="p-ruta">Ruta</button>
+    <button role="tab" id="t-mio" aria-controls="p-mio">Lo mío</button>
+  </div>
+  <div id="explorar">
+    <div id="rapidos" role="group" aria-label="Filtros rápidos"></div>
+    <div class="filtros">
+      <label for="zona" class="oculto">Zona</label>
+      <select id="zona"></select>
+      <label class="interruptor"><input type="checkbox" id="ocultar"> Ocultar encontrados</label>
+    </div>
+    <div class="modos" role="group" aria-label="Cómo verlo">
+      <button id="v-cats">Categorías</button>
+      <button id="v-lista">Lista</button>
+    </div>
+  </div>
+  <div id="cuerpo">
+    <section role="tabpanel" id="p-plan" aria-labelledby="t-plan"></section>
+    <section role="tabpanel" id="p-cats" aria-labelledby="t-cats"></section>
+    <section id="p-lista" aria-label="Lista de puntos"></section>
+    <section role="tabpanel" id="p-ruta" aria-labelledby="t-ruta"></section>
+    <section role="tabpanel" id="p-mio" aria-labelledby="t-mio"></section>
+  </div>
+</aside>
+
+<main>
+  <div id="mapa" aria-label="Mapa de Leonida"></div>
+  <div class="controles">
+    <button id="abrir-panel" class="solo-movil">Filtros</button>
+    <button id="calle">A pie de calle</button>
+    <button id="luz"></button>
+    <button id="nuevo">Añadir marcador</button>
+    <button id="entero">Ver todo el mapa</button>
+  </div>
+  <div class="zoom">
+    <button id="mas" class="icono" aria-label="Acercar" title="Acercar">+</button>
+    <button id="menos" class="icono" aria-label="Alejar" title="Alejar">−</button>
+  </div>
+  <div id="escala" aria-hidden="true"></div>
+  <div id="jugar" aria-label="Ruta guiada" hidden></div>
+  <div id="etiqueta" hidden></div>
+  <div id="cargando" role="status" hidden>Preparando la calle…</div>
+  <div id="aviso" role="status" hidden></div>
+</main>
+
+<aside id="ficha" aria-label="Detalle del punto" hidden></aside>
+
+<dialog id="dialogo"></dialog>
+<dialog id="visor" aria-label="Foto ampliada"></dialog>
+<div id="pie" hidden></div>
+
+<noscript>Esta página necesita JavaScript.</noscript>
+<script src="lib/leaflet.js"></script>
+<script src="datos/datos.js"></script>
+<script src="datos/escudos.js"></script>
+<script src="js/objetivos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

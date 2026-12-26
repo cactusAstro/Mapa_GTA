@@ -1,0 +1,8 @@
+.DS_Store
+**/.DS_Store
+__pycache__/
+*.pyc
+
+# Copias duplicadas que crea iCloud (no hacen falta)
+* 2.*
+* 2

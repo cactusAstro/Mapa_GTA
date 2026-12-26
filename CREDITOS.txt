@@ -1,0 +1,11 @@
+Datos, mapa, iconos y fotos: Open GTA 6 Map (fbritoferreira y colaboradores), CC BY 4.0
+  https://github.com/fbritoferreira/gta6 · https://creativecommons.org/licenses/by/4.0/
+  Versión descargada el 26 de diciembre de 2026. Texto completo en LICENCIA_datos.txt.
+  Cambios: categorías reorganizadas y renombradas, lugares repetidos unidos, velocidades y
+  distancias pasadas a km/h y metros, datos extra traducidos y formato convertido a datos.js.
+Iconos de reserva: Lucide (ISC). Ver iconos/LICENSE.
+Leaflet 1.9.4 (BSD-2). Ver lib/LICENCIA_leaflet.txt.
+Grand Theft Auto, su mapa y sus capturas son de Rockstar Games y Take-Two Interactive.
+Página privada, sin relación con ellos ni con GTABase, de donde no se ha copiado ningún dato.
+Calles y vías: Open GTA 6 Map (CC BY 4.0), simplificadas. Edificios: calcados de la imagen del mismo mapa.
+Objetivos del 100 %: cantidades comprobadas en PowerPyx, Timesaver y Push Square; pesos en %, solo de Stealthy Gaming.
